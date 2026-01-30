@@ -1,0 +1,7 @@
+{
+  "name": "SpendWise AI",
+  "description": "A high-performance, mobile-first expense manager with AI-driven financial insights, real-time budgeting, and beautiful data visualizations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
